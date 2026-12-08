@@ -1,5 +1,5 @@
 FROM node:26.14.0-alpine AS base
-RUN corepack enable
+RUN npm install -g pnpm@10
 WORKDIR /app
 
 FROM base AS deps
